@@ -1,0 +1,48 @@
+# ── Node ─────────────────────────────────────────────────────────────
+node_modules/
+dist/
+*.local
+.npm/
+.vite/
+
+# ── Rust / Tauri ─────────────────────────────────────────────────────
+target/
+frontend/src-tauri/target/
+frontend/src-tauri/gen/
+frontend/src-tauri/binaries/
+
+# ── Python ───────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+env/
+build/
+backend/build/
+backend/dist/
+backend/*.spec
+
+# ── IDE ──────────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ── OS ───────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── Secrets / local data ─────────────────────────────────────────────
+.env
+.env.local
+*.mlpx
+tests/fixtures/*.large.csv
+
+.claude
+CLAUDE.md

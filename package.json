@@ -1,0 +1,19 @@
+{
+  "name": "ml-playground-workspace",
+  "private": true,
+  "version": "0.1.0",
+  "description": "ML Playground — desktop app root workspace scripts",
+  "scripts": {
+    "dev": "concurrently -k -n backend,frontend -c blue,magenta \"npm:dev:backend\" \"npm:dev:frontend\"",
+    "dev:backend": "cd backend && python -u main.py",
+    "dev:frontend": "cd frontend && npm run tauri -- dev",
+    "install:frontend": "cd frontend && npm install",
+    "install:backend": "cd backend && pip install -r requirements.txt",
+    "setup": "npm run install:frontend && npm run install:backend",
+    "build:sidecar": "cd backend && python build_sidecar.py",
+    "build:app": "cd frontend && npm run tauri -- build"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.0"
+  }
+}

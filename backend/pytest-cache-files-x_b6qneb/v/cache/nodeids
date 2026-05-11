@@ -1,0 +1,8 @@
+[
+  "tests/test_end_to_end.py::test_all_registered_backends_smoke",
+  "tests/test_end_to_end.py::test_analysis_pipeline",
+  "tests/test_end_to_end.py::test_parsing_csv_roundtrip",
+  "tests/test_end_to_end.py::test_pipeline_executes",
+  "tests/test_end_to_end.py::test_training_produces_reasonable_r2[linear]",
+  "tests/test_end_to_end.py::test_training_produces_reasonable_r2[random_forest]"
+]

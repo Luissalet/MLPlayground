@@ -1,0 +1,23 @@
+# Core web server
+fastapi==0.115.6
+uvicorn[standard]==0.32.1
+python-multipart==0.0.19
+
+# Data handling
+pandas==2.2.3
+numpy==2.2.0
+scipy==1.14.1
+openpyxl==3.1.5          # .xlsx reading
+chardet==5.2.0           # encoding detection
+pyarrow==18.1.0          # parquet
+
+# ML models
+scikit-learn==1.6.0
+xgboost==2.1.3
+
+# Interpretability (optional for MVP, cheap)
+shap==0.46.0
+
+# Utilities
+joblib==1.4.2
+pydantic==2.10.3
